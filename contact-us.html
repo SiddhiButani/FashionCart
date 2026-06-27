@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact-us</title>
+</head>
+
+<body>
+    <div id="header"></div>
+    <section class="support-section">
+        <div class="container">
+            <h2>NEED MORE SUPPORT?</h2>
+            <p class="support-text">
+                Our dedicated Customer Service Team is here to help you, or for quicker assistance you can explore our
+                FAQ
+                to find the information you need.</p>
+            <p class="support-text">
+                You can also use our AI chatbot available 24/7 for quick answers related to orders, delivery, returns,
+                or refunds. If further assistance is required, you will be connected to a live agent during working
+                hours. </p>
+            <!-- faq section -->
+            <div class="faq-section">
+                <h3>FAQs</h3>
+                <div class="faq-box">
+                    <div class="faq-item" onclick="toggleFaq(this)">
+                        <span>WHERE IS MY REFUND?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-content">
+                        <p>
+                            Refunds are processed within 7–10 business days after we receive your returned item.
+                            You will receive a confirmation email once the refund is initiated.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-box">
+                    <div class="faq-item" onclick="toggleFaq(this)">
+                        <span>HOW DO I CHANGE MY ORDER?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-content">
+                        <p>
+                            To change your order, please contact our Customer Service Team as soon as possible.
+                            Changes can only be made before the order is shipped.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-box">
+                    <div class="faq-item" onclick="toggleFaq(this)">
+                        <span>I WANT TO RETURN SOMETHING</span>
+                        <span class="icon">+</span>
+                    </div>
+
+                    <div class="faq-content">
+                        <p>
+                            Items can be returned within 7 days of delivery. Products must be unused,
+                            unwashed, and with original tags intact.
+                        </p>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+  <!-- ---------- contact form section ----------- -->
+    <div class=" container contact-form-wrapper">
+        <h2>Send Us a Message</h2>
+        <p class="form-subtext">
+            Please fill in the form below to get in touch with us.</p>
+        <form class="contact-form">
+            <div class="form-row">
+                <input type="text" placeholder="First name">
+                <input type="text" placeholder="Last name">
+            </div>
+
+            <div class="form-row">
+                <input type="email" placeholder="Email address">
+                <input type="tel" placeholder="Phone number">
+            </div>
+
+            <textarea placeholder="Message"></textarea>
+            <button type="submit" class="btn">Submit</button>
+        </form>
+    </div>
+    <div id="footer"></div>
+
+    <script>
+        function toggleFaq(item) {
+            const content = item.nextElementSibling;
+            const icon = item.querySelector(".icon");
+
+            if (content.style.display === "block") {
+                content.style.display = "none";
+                icon.textContent = "+";
+            } else {
+                content.style.display = "block";
+                icon.textContent = "−";
+            }
+        }
+        fetch("header.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("header").innerHTML = data);
+
+        fetch("footer.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("footer").innerHTML = data);
+    </script>
+</body>
+</html>

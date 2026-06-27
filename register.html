@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Register | VastraHub</title>
+</head>
+
+<body>
+    <div id="header"></div>
+    <section class="auth-section">
+        <div class="auth-box">
+            <h2>Create Account</h2>
+            <form id="registerForm">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email address" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+
+                <button type="submit" class="btn">Register</button>
+            </form>
+            <p class="auth-text">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+        </div>
+    </section>
+
+    <div id="footer"></div>
+
+    <script>
+        fetch("header.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("header").innerHTML = data);
+
+        fetch("footer.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("footer").innerHTML = data);
+        document.getElementById("registerForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const password = document.getElementById("password").value;
+            const confirmPassword = document.getElementById("confirmPassword").value;
+
+            if (name === "") {
+                alert("Please enter your full name");
+                return;
+            }
+            const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+            if (!email.match(emailPattern)) {
+                alert("Please enter a valid email address");
+                return;
+            }
+            if (password.length < 6) {
+                alert("Password must be at least 6 characters long");
+                return;
+            }
+            if (password !== confirmPassword) {
+                alert("Passwords do not match");
+                return;
+            }
+            alert("Registration successful 🎉");
+            window.location.href = "index.html";
+
+        });
+    </script>
+</body>
+</html>
