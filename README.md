@@ -21,24 +21,6 @@
 - 🧭 Easy navigation between pages
 
 
-## 💻 Running the Project
-
-FashionCart is a frontend project, so no database or backend server is required for the basic website.
-
-The project uses:
-
-```text
-HTML → Structure
-CSS → Design
-JavaScript → Functionality
-```
-
----
-
-## 🔄 GitHub Deployment
-
-The project can be deployed using **GitHub Pages**.
-
 ## 🎯 Project Objective
 
 The main objective of FashionCart is to develop a responsive and interactive e-commerce frontend that demonstrates practical implementation of **HTML, CSS, and JavaScript** concepts.
