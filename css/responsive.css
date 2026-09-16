@@ -1,11 +1,87 @@
-@media (max-width: 360px) {
-  .footer-box h3 {
-    font-size: 16px;
+/* ---------------- TABLET (max-width: 1024px) ---------------- */
+@media (max-width: 1024px) {
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
   }
-  .footer-box ul li {
-    font-size: 13px;
+  .footer-box h3 {
+    font-size: 18px;
   }
 }
+
+/* ---------------- SMALL TABLET / MOBILE LANDSCAPE (max-width: 900px) ---------------- */
+@media (max-width: 900px) {
+  .cart-container {
+    flex-direction: column;
+  }
+  .cart-left,
+  .cart-right {
+    width: 100%;
+    border: none;
+    padding: 0;
+  }
+  .pro-container {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+}
+
+/* ---------------- MOBILE (max-width: 600px) ---------------- */
+@media (max-width: 600px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    text-align: center;
+  }
+  .footer-box {
+    width: 100%;
+  }
+  .footer-box ul {
+    padding: 0;
+  }
+  .footer-box ul li {
+    justify-content: center;
+    font-size: 14px;
+  }
+  .footer-box ul li i {
+    margin-right: 6px;
+  }
+
+  /*---- footer top ------*/
+  .footer-top {
+    padding: 40px 15px;
+  }
+  .footer-logo {
+    font-size: 26px;
+    letter-spacing: 4px;
+  }
+  .footer-social a {
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+    margin: 6px;
+  }
+  .banner-data {
+    flex-direction: column;
+  }
+  .banner-data .img1 {
+    width: 100%;
+  }
+  .features .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .feature-box {
+    width: 100%;
+  }
+}
+
+/* ---------------- EXTRA SMALL MOBILE (max-width: 550px) ---------------- */
 @media (max-width: 550px) {
   .header-top {
     display: flex;
@@ -32,6 +108,7 @@
   }
   .menu nav ul {
     flex-direction: row;
+    flex-wrap: wrap;
   }
   .menu nav ul li {
     margin: 7px 5px;
@@ -48,15 +125,13 @@
     padding: 5px;
     font-size: 10px;
   }
-  /* -----------data content: --------- */
+  /* -----------data content --------- */
   .data-content {
-    height: 60px;
-    width: 70px;
-    font-size: 8px;
-    padding: 3px;
+    font-size: 10px;
+    padding: 8px;
   }
   .data-content a {
-    padding: 5px;
+    padding: 5px 10px;
   }
   /* ------wishlist------ */
   .qty-box {
@@ -70,24 +145,15 @@
   .price {
     font-size: 14px;
   }
-  /* ------ footer ------------  */
-  /* desktop (default stays same) */
-  .footer-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-  }
   .footer-links {
     padding: 30px 0;
   }
   /* --------profile layout --------- */
-  /* overall layout */
   .profile-layout {
     flex-direction: column;
     margin: 20px;
     gap: 20px;
   }
-  /*---- sidebar---- */
   .profile-sidebar {
     width: 100%;
   }
@@ -98,7 +164,6 @@
   .profile-sidebar ul li i {
     font-size: 16px;
   }
-  /* ----- main content ------- */
   .profile-content {
     width: 100%;
     padding: 20px;
@@ -107,74 +172,25 @@
     font-size: 20px;
     margin-bottom: 20px;
   }
-  /*-------- info rows------ */
   .profile-box .info-row {
     flex-direction: column;
     align-items: flex-start;
     gap: 6px;
     font-size: 14px;
   }
-  /* edit button */
   .profile-box .btn {
     width: 100%;
     text-align: center;
     margin-top: 20px;
   }
-  /* ---------------- TABLET ---------------- */
-  @media (max-width: 1024px) {
-    .footer-grid {
-      grid-template-columns: repeat(2, 1fr);
-      gap: 30px;
-    }
-    .footer-box h3 {
-      font-size: 18px;
-    }
-  }
-  /* ---------------- MOBILE ---------------- */
-  @media (max-width: 600px) {
-    .footer-grid {
-      grid-template-columns: 1fr;
-      gap: 25px;
-      text-align: center;
-    }
-    .footer-box {
-      width: 100%;
-    }
-    .footer-box ul {
-      padding: 0;
-    }
-    .footer-box ul li {
-      justify-content: center;
-      font-size: 14px;
-    }
-    .footer-box ul li i {
-      margin-right: 6px;
-    }
-
-    /*---- footer top ------*/
-    .footer-top {
-      padding: 40px 15px;
-    }
-    .footer-logo {
-      font-size: 26px;
-      letter-spacing: 4px;
-    }
-    .footer-social a {
-      width: 44px;
-      height: 44px;
-      line-height: 44px;
-      margin: 6px;
-    }
-  }
 }
-@media (max-width: 900px) {
-  .cart-container {
-    flex-direction: column;
+
+/* ---------------- TINY MOBILE (max-width: 360px) ---------------- */
+@media (max-width: 360px) {
+  .footer-box h3 {
+    font-size: 16px;
   }
-  .cart-left,
-  .cart-right {
-    width: 100%;
-    border: none;
-    padding: 0;
+  .footer-box ul li {
+    font-size: 13px;
   }
 }

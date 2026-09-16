@@ -16,8 +16,10 @@ html {
   padding: 0;
   box-sizing: border-box;
   font-family: "Montserrat", sans-serif;
+}
+a, button, .btn, .subbox1, .feature-box, .wishlist-btn, .footer-social a {
   transition: color 0.25s ease, background-color 0.25s ease,
-    transform 0.25s ease, box-shadow 0.25s ease;
+    transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 body {
@@ -61,11 +63,10 @@ a {
 /*---- header ----*/
 .main-header {
   background-color: #fff;
-  padding: none;
+  padding: 0;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
 }
 .header-top {
-  padding: auto;
   display: flex;
   justify-content: space-between;
   padding: 10px 0;
@@ -88,10 +89,6 @@ a {
 }
 .header-info i {
   color: var(--primary) !important;
-  margin-right: 5px;
-}
-.header-info i {
-  color: var(--primary-color);
   margin-right: 5px;
 }
 
@@ -135,7 +132,7 @@ a {
 .menu nav ul li a:hover::after {
   width: 100%;
 }
-span {
+.banner-content span {
   margin: 0 10px;
   font-weight: 300;
 }
@@ -444,6 +441,8 @@ span {
 /* LEFT */
 .cart-left {
   width: 65%;
+  background: #fff;
+  padding: 20px;
 }
 .cart-item {
   display: flex;
@@ -487,7 +486,7 @@ span {
 .cart-right {
   width: 35%;
   border-left: 1px solid #ddd;
-  padding: 20px;
+  padding: 20px 20px 20px 30px;
   background: #fff;
 }
 .summary-row {
@@ -499,20 +498,6 @@ span {
 .checkout-btn {
   width: 100%;
   align-items: center;
-}
-.discount {
-  color: #d32f2f;
-}
-.cart-right {
-  width: 35%;
-  border-left: 1px solid #ddd;
-  padding-left: 30px;
-}
-.summary-row {
-  display: flex;
-  justify-content: space-between;
-  margin: 10px 0;
-  font-size: 14px;
 }
 .discount {
   color: #d32f2f;
